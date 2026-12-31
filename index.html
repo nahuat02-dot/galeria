@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#E3281D" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#E3281D" media="(prefers-color-scheme: light)">
+  <title>Tu Foto del Evento</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="brand-header">
+      <!-- Reemplaza assets/logo.png por tu propio logo (PNG o SVG) -->
+      <img
+        src="assets/logo.png"
+        alt="Logo del estudio"
+        class="brand-logo"
+        width="180"
+        height="48"
+      >
+      <p id="event-name" class="event-pill" hidden></p>
+    </header>
+
+    <section class="card" aria-live="polite">
+      <div id="photo-stage" class="photo-stage is-loading">
+        <div id="loader" class="loader" role="status" aria-label="Cargando tu foto">
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Cargando tu foto...</span>
+        </div>
+
+        <img
+          id="photo-preview"
+          class="photo-preview"
+          alt="Foto del evento con marco"
+          fetchpriority="high"
+          decoding="async"
+          hidden
+        >
+
+        <div id="error-box" class="error-box" hidden>
+          <p class="error-title">No se pudo cargar la vista previa</p>
+          <p class="error-desc">Aún puedes abrir o descargar tu foto directamente con el botón de abajo.</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a id="download-btn" class="btn btn-primary" href="#" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Descargar foto</span>
+        </a>
+
+        <a id="drive-view-btn" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" hidden>
+          Abrir en Google Drive
+        </a>
+
+        <a id="gallery-btn" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer" hidden>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1"/>
+            <rect x="14" y="3" width="7" height="7" rx="1"/>
+            <rect x="14" y="14" width="7" height="7" rx="1"/>
+            <rect x="3" y="14" width="7" height="7" rx="1"/>
+          </svg>
+          <span>Ver todas las fotos del evento</span>
+        </a>
+      </div>
+
+      <p class="ios-tip">
+        Tip en iPhone: también puedes mantener presionada la foto y elegir <strong>Guardar en Fotos</strong>.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>Gracias por compartir este momento</p>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
