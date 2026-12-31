@@ -11,10 +11,10 @@
   --muted-dark: #9ba3b8;
   --border-light: rgba(20, 23, 31, 0.08);
   --border-dark: rgba(255, 255, 255, 0.10);
-  --accent-light: #4f46e5;
-  --accent-dark: #6366f1;
-  --accent-hover-light: #4338ca;
-  --accent-hover-dark: #818cf8;
+  --accent-light: #E3281D;
+  --accent-dark: #E3281D;
+  --accent-hover-light: #C51F15;
+  --accent-hover-dark: #F03B30;
 
   --bg: var(--bg-light);
   --surface: var(--surface-light);
@@ -88,9 +88,12 @@ body {
 }
 
 .brand-logo {
-  max-height: 56px;
+  max-height: 68px;
   width: auto;
   object-fit: contain;
+  background: #14161d;
+  padding: 10px 20px;
+  border-radius: 16px;
 }
 
 .event-pill {
